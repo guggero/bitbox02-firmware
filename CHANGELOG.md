@@ -11,6 +11,7 @@ recorded separately.
 - Bitcoin: allow signing messages with taproot (P2TR) keys, as BIP-322 simple signatures
 - Bitcoin: sign BIP-322 messages and proofs of funds with any account, including multisig and policies, by signing the BIP-322 PSBT
 - Bitcoin: allow wallet policies on regtest
+- Bitcoin: allow exporting Taproot multisig xpubs at m/48'/coin'/account'/3' without warning
 
 ### v9.30.0
 - Reject Bitcoin outputs that combine Silent Payments with payment requests
