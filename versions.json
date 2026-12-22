@@ -1,5 +1,5 @@
 {
-  "firmware": "v9.30.0",
+  "firmware": "v9.31.0",
   "bootloader": "v1.3.0",
   "stage0": 3,
   "stage1_monotonic": 3

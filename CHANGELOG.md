@@ -6,14 +6,16 @@ recorded separately.
 
 ## Firmware
 
+### v9.31.0
+- Bitcoin: sign MuSig2 (BIP-327) inputs of Taproot wallet policies containing `musig()` keys, including single-round signing when the device is the last participant to contribute a nonce, and inputs whose key path and leaves use several aggregates of our key
+- Bitcoin: allow exporting Taproot multisig xpubs at m/48'/coin'/account'/3' without warning
+- Bitcoin: allow wallet policies on regtest
+- Bitcoin: sign BIP-322 messages and proofs of funds with MuSig2 inputs
+
 ### Unreleased
 - Ethereum: support signing transactions with up to 1 MiB of calldata
 - Bitcoin: allow signing messages with taproot (P2TR) keys, as BIP-322 simple signatures
 - Bitcoin: sign BIP-322 messages and proofs of funds with any account, including multisig and policies, by signing the BIP-322 PSBT
-- Bitcoin: allow wallet policies on regtest
-- Bitcoin: allow exporting Taproot multisig xpubs at m/48'/coin'/account'/3' without warning
-- Bitcoin: sign MuSig2 (BIP-327) inputs of Taproot wallet policies containing `musig()` keys, including single-round signing when the device is the last participant to contribute a nonce, and inputs whose key path and leaves use several aggregates of our key
-- Bitcoin: sign BIP-322 messages and proofs of funds with MuSig2 inputs
 
 ### v9.30.0
 - Reject Bitcoin outputs that combine Silent Payments with payment requests
